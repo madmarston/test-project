@@ -1,0 +1,1 @@
+console.log("App started"); //Message appears in browser console when loaded
